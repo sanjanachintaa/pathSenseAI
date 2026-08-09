@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PathSense AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Splash Screen -->
+<div id="splash">
+  <div class="logo">🧭</div>
+  <h1>PathSense AI</h1>
+  <p>Your AI Vision Assistant</p>
+  <button id="startBtn">Tap to Begin</button>
+</div>
+
+<!-- Main App -->
+<div id="app" style="display:none;">
+
+  <video id="video" autoplay playsinline muted></video>
+  <canvas id="overlay"></canvas>
+
+  <div id="header">
+    <h1>🧭 PathSense AI</h1>
+    <div id="status">🟢 AI Ready</div>
+  </div>
+
+  <div id="caption">Starting camera...</div>
+
+  <div id="homePanel">
+    <button id="walkBtn">🚶<span>Walking Mode</span></button>
+    <button id="sceneBtn">🌍<span>Describe Scene</span></button>
+    <button id="textBtn">📖<span>Read Text</span></button>
+    <button id="objectBtn">🔍<span>Identify Object</span></button>
+    <button id="socialBtn">🙂<span>Social Cues</span></button>
+    <button id="crossingBtn">🚦<span>Crossing Check</span></button>
+    <button id="identifyBtn">👤<span>Who Is This</span></button>
+  </div>
+
+  <button id="settingsBtn">⚙️ Settings</button>
+  <button id="sosBtn">🆘 SOS</button>
+  <button id="debugToggle">Show AI View</button>
+
+  <div id="settingsPanel">
+    <h2>Accessibility Settings</h2>
+    <button id="contrastBtn">🌗 High Contrast</button>
+    <button id="textSizeBtn">🔠 Large Text</button>
+    <select id="languageSelect">
+      <option value="en-US">English</option>
+      <option value="hi-IN">Hindi</option>
+      <option value="mr-IN">Marathi</option>
+    </select>
+    <button id="closeSettings">✖ Close</button>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.10.0/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+
+<script src="detection.js"></script>
+<script src="corridor.js"></script>
+<script src="perception.js"></script>
+<script src="sos.js"></script>
+<script src="settings.js"></script>
+<script src="home.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
